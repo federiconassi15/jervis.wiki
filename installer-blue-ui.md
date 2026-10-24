@@ -1,7 +1,9 @@
-# Installer: Installation Control Deck
+# Installer: Installation Control Deck (historical Jervis 7.x)
 
 > **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
 
+
+**Jervis 8 note:** This page documents the old fullscreen installer, which is no longer the default. See [current installation](getting-started-installation) and [installer overview](installer-overview) for Jervis 8 numbered terminal prompts.
 
 ## Purpose
 

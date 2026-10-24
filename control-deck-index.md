@@ -1,9 +1,6 @@
 # Control Deck
 
-> **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
-
-
-Detailed Jervis 7.1 documentation for **Control Deck**.
+Historical Control Deck documentation from Jervis 7.x. In Jervis 8, `jervis` and `jervis tui` open the plain terminal menu. Use `jervis legacy-tui` to access this older fullscreen Control Deck on supported terminals.
 
 - [Overview](control-deck-overview)
 - [Navigation](control-deck-navigation)
