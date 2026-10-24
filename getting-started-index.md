@@ -23,6 +23,8 @@ Entry points for **Jervis 8.0.1**. The main menu and installer use plain termina
 - [Security Basics](getting-started-security-basics)
 - [Troubleshooting](getting-started-troubleshooting)
 
+**For developers:** [Jervis 8.1 Evolve](evolve-index) documents the next unreleased feature line.
+
 For current commands and setup behavior, see [CLI Reference](reference-cli) and [Installer](installer-index).
 
 [Back to Wiki Home](Home)

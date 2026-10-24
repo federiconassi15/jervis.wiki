@@ -6,6 +6,12 @@ Welcome to the **Jervis 8.0** documentation. The Jervis 8.0.1 patch fixes Linux/
 
 Read the [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md) or visit [GitHub Releases](https://github.com/federiconassi15/jervis/releases) for verified downloads.
 
+## Jervis 8.1 — Evolve development preview
+
+The next feature line is being implemented in [draft PR #3](https://github.com/federiconassi15/jervis/pull/3). The stable release remains **8.0.1**.
+
+Read the [complete Evolve overview](evolve-index) and its nine feature pages: [HyperCore](evolve-hypercore), [Adaptive Dialogue](evolve-local-dialogue), [Voice](evolve-voice-engine), [Self-Healing](evolve-self-healing), [Better CLI](evolve-better-cli), [Control Center](evolve-control-center), [Offline Commands](evolve-offline), [Plugins](evolve-plugins), [Companion](evolve-companion) and [Encrypted Backups](evolve-encrypted-backups). These pages describe development functionality and outstanding release gates, not claims of a shipped 8.1 version.
+
 ## Start here
 
 - [Installation](getting-started-installation)

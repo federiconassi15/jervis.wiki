@@ -20,6 +20,21 @@
 - [Troubleshooting](troubleshooting-index)
 - [Reference](reference-index)
 
+## Jervis 8.1 — draft
+
+- [Evolve overview](evolve-index)
+- [HyperCore](evolve-hypercore)
+- [Adaptive Dialogue](evolve-local-dialogue)
+- [Self-Healing](evolve-self-healing)
+- [Better CLI](evolve-better-cli)
+- [Voice Engine 2.0](evolve-voice-engine)
+- [Control Center](evolve-control-center)
+- [Offline Commands](evolve-offline)
+- [Plugin System](evolve-plugins)
+- [Companion Mode](evolve-companion)
+- [Encrypted Backups](evolve-encrypted-backups)
+- [Security & release gates](evolve-security-and-testing)
+
 ## Jervis 8.0
 
 - [Install / upgrade](getting-started-installation)
