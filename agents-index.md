@@ -1,6 +1,9 @@
 # Agents & MCP
 
-Detailed Jervis 7.3 documentation for **Agents & MCP**.
+> **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
+
+
+Detailed Jervis 7.1 documentation for **Agents & MCP**.
 
 - [Overview](agents-overview)
 - [Openclaw Agents](agents-openclaw-agents)

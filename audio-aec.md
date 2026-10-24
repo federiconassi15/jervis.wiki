@@ -1,8 +1,11 @@
 # Audio: Acoustic echo cancellation
 
-## Status in Jervis 7.3
+> **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
 
-Jervis 7.3 **does not claim a live acoustic echo-cancellation pipeline**. The
+
+## Status in Jervis 7.1
+
+Jervis 7.1 **does not claim a live acoustic echo-cancellation pipeline**. The
 configuration key exists for forward compatibility, but its public default is
 off.
 

@@ -1,5 +1,8 @@
 # Platforms: macOS
 
+> **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
+
+
 ## Runtime model
 
 macOS uses the same Jervis core, config schema, trusted-session logic,
@@ -10,7 +13,7 @@ selected through ADB.
 
 ## Startup
 
-Jervis 7.3 uses a per-user launchd **LaunchAgent**. This keeps Jervis inside
+Jervis 7.1 uses a per-user launchd **LaunchAgent**. This keeps Jervis inside
 the logged-in user's GUI/CoreAudio session, where microphone privacy
 permissions and normal audio devices are available.
 

@@ -1,8 +1,11 @@
 # Troubleshooting: Tts Fails
 
+> **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
+
+
 ## Scope
 
-This page is the Jervis 7.3 reference for **Tts Fails** within **Troubleshooting**. Jervis is designed as one cross-platform assistant rather than three loosely related ports, so feature behavior is defined by the shared core and translated to each host only where the operating system genuinely differs.
+This page is the Jervis 7.1 reference for **Tts Fails** within **Troubleshooting**. Jervis is designed as one cross-platform assistant rather than three loosely related ports, so feature behavior is defined by the shared core and translated to each host only where the operating system genuinely differs.
 
 ## Expected behavior
 
@@ -20,7 +23,7 @@ Desktop mode is optimized for the user's normal speakers, microphone, login sess
 
 ## Maintenance
 
-Jervis automated maintenance stays on the current major/minor line. A 7.3.x build may move to a newer 7.3.x patch after validation, but automation must not turn it into 7.2 or 8. External dependency changes should be adapted and tested before pins are updated.
+Jervis automated maintenance stays on the current major/minor line. A 7.1.x build may move to a newer 7.1.x patch after validation, but automation must not turn it into 7.2 or 8. External dependency changes should be adapted and tested before pins are updated.
 
 ## Security and privacy
 

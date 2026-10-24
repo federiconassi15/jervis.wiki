@@ -1,5 +1,8 @@
 # OpenClaw: Authentication
 
+> **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
+
+
 ## Jervis-owned presentation
 
 Jervis 7.3.1 renders OpenClaw's own onboarding wizard over Gateway RPC instead of handing the terminal to OpenClaw.

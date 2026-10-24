@@ -1,5 +1,8 @@
 # Installer: Installation Control Deck
 
+> **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
+
+
 ## Purpose
 
 Jervis 7.3.1 upgrades the installer presentation into a terminal-oriented **Installation Control Deck** while preserving the same cross-platform transactional install engine.

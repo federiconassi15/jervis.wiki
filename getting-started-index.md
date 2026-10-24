@@ -1,6 +1,6 @@
 # Getting Started
 
-Current documentation for Jervis **7.3** and the **7.3.1 hardening line**.
+Entry points for **Jervis 8.0.1**. The main menu and installer use plain terminal prompts; specialist Jervis 7.x pages are retained as historical references.
 
 - [Overview](getting-started-overview)
 - [Requirements](getting-started-requirements)
@@ -23,6 +23,6 @@ Current documentation for Jervis **7.3** and the **7.3.1 hardening line**.
 - [Security Basics](getting-started-security-basics)
 - [Troubleshooting](getting-started-troubleshooting)
 
-For current performance/hardening work, also see [CLI / benchmark](reference-cli) and the [Installer](installer-index).
+For current commands and setup behavior, see [CLI Reference](reference-cli) and [Installer](installer-index).
 
 [Back to Wiki Home](Home)

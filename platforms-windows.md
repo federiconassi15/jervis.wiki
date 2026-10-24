@@ -1,5 +1,8 @@
 # Platforms: Windows
 
+> **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
+
+
 ## Runtime model
 
 Windows uses the same Jervis core, config schema, trusted-session logic,
@@ -31,7 +34,7 @@ Server mode therefore keeps:
 - automatic startup when the configured user logs in.
 
 For a truly headless-before-login Windows service, use a future service backend
-that explicitly bridges the audio session; Jervis 7.3 does not pretend this is
+that explicitly bridges the audio session; Jervis 7.1 does not pretend this is
 already solved.
 
 ## Diagnostics

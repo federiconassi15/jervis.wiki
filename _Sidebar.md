@@ -20,11 +20,17 @@
 - [Troubleshooting](troubleshooting-index)
 - [Reference](reference-index)
 
-## 7.3 hardening
+## Jervis 8.0
 
-- [Installation Control Deck](installer-blue-ui)
+- [Install / upgrade](getting-started-installation)
+- [CLI commands](reference-cli)
+- [Versioning](development-versioning)
+- [Release workflow](development-release-workflow)
+
+## Historical Jervis 7 interface
+
+- [Old Installation Control Deck](installer-blue-ui)
 - [Terminal cues](installer-banter)
-- [CLI / benchmark](reference-cli)
 
 ## Canonical docs
 

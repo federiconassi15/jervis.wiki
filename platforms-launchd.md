@@ -1,8 +1,11 @@
 # Platforms: Launchd
 
+> **Historical Jervis 7.x documentation.** This page may describe earlier interfaces. For Jervis 8 use [installation](getting-started-installation), [CLI reference](reference-cli), or [8.0.1 release notes](https://github.com/federiconassi15/jervis/blob/main/docs/releases/8.0.1.md).
+
+
 ## Purpose
 
-This page covers **Launchd** for the **Platforms** subsystem in Jervis 7.3. The goal is to keep the feature understandable, inspectable, and portable across Windows, macOS, and Linux without splitting Jervis into separate products.
+This page covers **Launchd** for the **Platforms** subsystem in Jervis 7.1. The goal is to keep the feature understandable, inspectable, and portable across Windows, macOS, and Linux without splitting Jervis into separate products.
 
 ## Runtime relationship
 
